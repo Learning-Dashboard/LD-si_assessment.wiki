@@ -1,4 +1,4 @@
-# Learning Dashboard Quality Stratetgic Indicators Assessment
+# Learning Dashboard Stratetgic Indicators Assessment
 In the Strategic Indicator Assessment Model Wiki you can find different kinds of documentation according to your role.
 
 <table style="width:100%" border="0">
