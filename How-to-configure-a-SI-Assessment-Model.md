@@ -50,7 +50,7 @@ For instance, in the following figure, associated to the SI _On-Time Delivery_ w
 
 The objective of this step is to train the SI estimation model using the information gathered in the previous stages.  To do so, perform the following activities:
 
-1. Build the Bayesian Network with Netica GUI. Add one node per factor and one for the SI. Factors nodes&#39; names need to be the same as the corresponding &quot;factor&quot; term in elasticsearch documents. To enter that name and the categories, right click on the node and edit it from &quot;Properties&quot;. To enter the CPT, right click on it and then click on &quot;Table&quot;. On nodes on which the WSA will be executed, enter only the partial CPT.
+1. Build the Bayesian Network with Netica GUI. Add one node per factor and one for the SI. Factors nodes&#39; names need to be the same as the corresponding &quot;factor&quot; term in MongoDB documents. To enter that name and the categories, right click on the node and edit it from &quot;Properties&quot;. To enter the CPT, right click on it and then click on &quot;Table&quot;. On nodes on which the WSA will be executed, enter only the partial CPT.
 
 2. To run the the WSA (Weighted Sum Algorithm) to automatically inflict the unfilled rows of the CPT.  Run the Java project [qrapids-WSA](https://github.com/q-rapids/qrapids-WSA). See the **README** file for instructions.
 
